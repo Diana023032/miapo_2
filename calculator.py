@@ -3,7 +3,7 @@ from tkinter import *
 
 def main():
     root = Tk()
-    root.geometry("268x288")
+    root.geometry("300x300")
     root.resizable(0, 0)
     root.title("КалькультоР")
     
