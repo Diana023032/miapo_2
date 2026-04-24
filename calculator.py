@@ -1,7 +1,18 @@
-# calculator.py - базовая версия
 from tkinter import *
 
+expression = ''
+input_field = None
+
+def add_digit(digit):
+    global expression
+    global input_field
+    input_field['state'] = "normal"
+    expression += digit
+    input_field.insert(END, digit)
+    input_field['state'] = "readonly"
+
 def main():
+    global input_field
     root = Tk()
     root.geometry("268x288")
     root.resizable(0, 0)
